@@ -20,6 +20,10 @@
     <a href="assets/diploma_ml.jpg" target="_blank">
       <img src="assets/diploma_ml.jpg" height="180" alt="Diploma ML" style="margin: 5px; border-radius: 6px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);"/>
     </a>
+    <!-- Диплом по Machine Learning 2 -->
+    <a href="assets/diploma_ml2.pdf" target="_blank">
+      <img src="assets/diploma_ml2.jpg" height="180" alt="Diploma ML 2" style="margin: 5px; border-radius: 6px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);"/>
+    </a>
   </p>
 </details>
 <!--
